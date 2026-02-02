@@ -1,6 +1,7 @@
 import './App.css'
 import Main from './Main.jsx'
 import Header from './Header.jsx'
+import Animals from './Animals.jsx'
 
 function App() {
 
@@ -8,6 +9,9 @@ function App() {
     <div>
       <Header />
       <Main />
+      <Animals selectedAnimal="cat" />
+      <Animals selectedAnimal="dog" />
+      <Animals selectedAnimal="zebra" />
     </div>
   )
 }
